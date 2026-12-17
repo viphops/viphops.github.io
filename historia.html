@@ -42,7 +42,16 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.4vw,48px);lin
 .note{font-size:13.5px;color:var(--muted);margin-top:22px}
 .cta{text-align:center}.cta .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
 footer{background:var(--deep);color:#c4d3ba;text-align:center;padding:48px 28px;font-size:14px}
-@media(max-width:760px){.steps{grid-template-columns:1fr}.seals{grid-template-columns:repeat(2,1fr)}section{padding:54px 0}.wrap{padding:0 20px}}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.card{background:var(--paper);padding:34px 28px}.card h3{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--deep);margin-bottom:10px}.card p{color:var(--ink2);font-size:15.5px}
+.cards4{grid-template-columns:repeat(4,1fr)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.split img,.wide-img{width:100%;border-radius:18px;border:1px solid var(--line-gold);box-shadow:0 24px 50px rgba(16,40,26,.12);object-fit:cover}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.gallery figure{margin:0}.gallery img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:1px solid var(--line-gold)}
+.gallery figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px;letter-spacing:.08em;text-transform:uppercase}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}.trio img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;border:1px solid var(--line-gold)}
+@media(max-width:760px){.steps,.cards,.cards4{grid-template-columns:1fr}.seals{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:28px}.gallery{grid-template-columns:repeat(2,1fr)}.trio{grid-template-columns:1fr}section{padding:54px 0}.wrap{padding:0 20px}}
 </style>
 </head>
 <body>
@@ -76,25 +85,82 @@ footer{background:var(--deep);color:#c4d3ba;text-align:center;padding:48px 28px;
 <p class="quote">“Não é cerveja. Não é refrigerante. <span>É VIP HOPS.</span>”</p>
 </div></section>
 
-<section><div class="wrap copy">
+<section class="paper"><div class="wrap copy">
 <p class="eyebrow">Uma nova forma de se hidratar</p>
 <h2>Hidratação elevada. <em>Sabor artesanal.</em></h2>
+<p>Descubra a combinação perfeita de água gaseificada pura e lúpulos alemães importados, redefinindo sua experiência de bebida.</p>
+<div class="cards">
+<div class="card"><h3>Lúpulos Alemães Nobres</h3><p>Infusão aromática de lúpulos importados da Baviera, para um sabor complexo e límpido.</p></div>
+<div class="card"><h3>Fórmula 0,0%</h3><p>Zero álcool, zero açúcar e zero calorias. Pura hidratação sem concessões ao seu estilo de vida.</p></div>
+<div class="card"><h3>Experiência Sensorial</h3><p>Uma jornada de sabor marcante para treinos, encontros sociais e alta gastronomia.</p></div>
+</div>
+<div class="trio">
+<img src="assets/lata-antiga.jpg" alt="Cones de lúpulo nobre com gotas de orvalho">
+<img src="assets/hero-antigo.jpg" alt="Lata VIP HOPS gelada na mão, com splash de água">
+<img src="assets/momento-2.jpg" alt="VIP HOPS gelada à beira da piscina">
+</div>
+</div></section>
+
+<section><div class="wrap split">
+<div class="copy">
+<p class="eyebrow">A essência do lúpulo</p>
+<h2>O coração aromático <em>da VIP HOPS</em></h2>
+<p>Nossa infusão de lúpulo alemão captura a riqueza de óleos essenciais naturais. Um perfil de sabor complexo e límpido, sem o amargor agressivo.</p>
+<p>Cada gota reflete um ritual urbano e natural, elevando sua hidratação a um novo patamar de sofisticação.</p>
+<p class="eyebrow" style="margin-top:30px">O que é a VIP HOPS?</p>
+<p style="margin-top:12px">A VIP HOPS é uma <strong>Água Lupulada Premium</strong>, criada para transformar a maneira como você se hidrata. Combina água gaseificada e infusão de lúpulo, proporcionando uma experiência refrescante, sofisticada e marcante.</p>
+<p><strong>Leve. Refrescante. Sem álcool, açúcar ou calorias.</strong></p>
+</div>
+<img src="assets/lupulo.jpg" alt="VIP HOPS Água Lupulada Premium entre cones de lúpulo">
+</div></section>
+
+<section><div class="wrap copy">
+<p class="eyebrow">Feita para quem escolhe diferente</p>
+<h2>Fórmula 0,0%. <em>Pura inovação.</em></h2>
 <p>A VIP HOPS é uma <strong>Água Lupulada Premium</strong>, criada para transformar a maneira como você se hidrata. Combina água gaseificada pura e infusão de lúpulos nobres alemães, proporcionando uma experiência refrescante, sofisticada e marcante. Leve, sem álcool, açúcar ou calorias.</p>
 <p>Nossa infusão de lúpulo alemão captura a riqueza dos óleos essenciais naturais da planta: um perfil de sabor complexo e límpido, sem o amargor agressivo. Cada gole reflete um ritual de frescor que eleva sua hidratação a outro patamar de sofisticação — no treino, nos encontros sociais e na alta gastronomia.</p>
 <div class="seals">
 <div class="seal"><b>0%</b><span>Álcool</span></div>
 <div class="seal"><b>0%</b><span>Açúcar</span></div>
 <div class="seal"><b>0%</b><span>Calorias</span></div>
-<div class="seal"><b>100%</b><span>Natural</span></div>
+<div class="seal"><b>100%</b><span>Lúpulos Alemães</span></div>
 </div>
 </div></section>
 
 <section class="paper"><div class="wrap copy">
-<p class="eyebrow">A força natural do lúpulo</p>
-<h2>Muito além do aroma <em>e do sabor</em></h2>
+<p class="eyebrow">Quais benefícios o lúpulo traz?</p>
+<h2>A força natural do lúpulo, <em>muito além do aroma e do sabor</em></h2>
 <p>O lúpulo é uma planta rica em compostos bioativos, incluindo polifenóis, flavonoides e ácidos amargos — entre eles o xanthohumol —, que vêm sendo estudados pela ciência por sua capacidade antioxidante e sua relação com processos inflamatórios, metabolismo e bem-estar.</p>
 <p>Na VIP HOPS, essa essência encontra a água gaseificada, criando uma experiência refrescante, leve e diferente das bebidas convencionais.</p>
+<div class="cards cards4">
+<div class="card"><h3>Compostos bioativos</h3><p>O lúpulo contém diferentes compostos naturais, como o xanthohumol e outros flavonoides.</p></div>
+<div class="card"><h3>Riqueza natural</h3><p>Uma planta com uma composição química complexa e tradicionalmente utilizada em diferentes culturas.</p></div>
+<div class="card"><h3>Potencial antioxidante</h3><p>Estudos mostram compostos do lúpulo por sua capacidade antioxidante e sua relação com processos de estresse oxidativo.</p></div>
+<div class="card"><h3>Estudos sobre bem-estar</h3><p>Estudos também mostram componentes do lúpulo relacionados a processos inflamatórios, metabolismo e outros aspectos da saúde — ainda com evidências variáveis conforme o composto e a dose.</p></div>
+</div>
+<p class="quote" style="margin-top:48px">O lúpulo é a essência. <span>A experiência é VIP.</span></p>
+<p style="text-align:center;color:var(--ink2);margin-top:14px">Água gaseificada + lúpulo + frescor + uma proposta premium.</p>
+<div class="cards">
+<div class="card" style="text-align:center"><h3>Compostos bioativos</h3></div>
+<div class="card" style="text-align:center"><h3>Potencial antioxidante</h3></div>
+<div class="card" style="text-align:center"><h3>Experiência refrescante</h3></div>
+</div>
 <p class="note">As indicações acima vêm de estudos sobre compostos do lúpulo, ainda em investigação e com evidências que variam conforme o composto e a dose. A VIP HOPS é uma bebida, não um medicamento.</p>
+</div></section>
+
+<section><div class="wrap copy">
+<p class="eyebrow">Momentos VIP HOPS</p>
+<h2>Lifestyle elevado. <em>Sem limites.</em></h2>
+<p>Descubra a VIP HOPS em cada aspecto da sua vida: do treino intenso aos encontros sociais, sempre com frescor e sofisticação.</p>
+<div class="gallery">
+<figure><img src="assets/momento-1.jpg" alt="VIP HOPS refrescância premium"><figcaption>Refrescância premium</figcaption></figure>
+<figure><img src="assets/momento-4.jpg" alt="VIP HOPS ao entardecer"><figcaption>Sabor refrescante, estilo VIP</figcaption></figure>
+<figure><img src="assets/momento-5.jpg" alt="A verdadeira refrescância lupulada"><figcaption>A verdadeira refrescância lupulada</figcaption></figure>
+<figure><img src="assets/momento-6.jpg" alt="A experiência premium de sabor e saúde"><figcaption>Experiência premium</figcaption></figure>
+<figure><img src="assets/momento-3.jpg" alt="VIP HOPS em letras de luz"><figcaption>Momentos VIP</figcaption></figure>
+<figure><img src="assets/logo-transparente.png" alt="Logo VIP HOPS Água Lupulada Premium"><figcaption>Água Lupulada Premium</figcaption></figure>
+</div>
+<p style="text-align:center;margin-top:36px"><a class="btn btn-outline" href="lifestyle.html">Conheça o Lifestyle VIP HOPS</a></p>
 </div></section>
 
 <section class="cta"><div class="wrap">
@@ -108,6 +174,6 @@ footer{background:var(--deep);color:#c4d3ba;text-align:center;padding:48px 28px;
 </div></section>
 </main>
 
-<footer>VIP HOPS — Água Lupulada Premium · Lúpulos nobres importados diretamente da Alemanha<br>Fernando Antônio Rezende Jr. · CNPJ 59.068.719/0001-07</footer>
+<footer>VIP HOPS — Água Lupulada Premium · Infusão de lúpulo alemão 0,0%<br>Fernando Antônio Rezende Jr. · CNPJ 59.068.719/0001-07<br>Armazém VIP · Rua Dr. João Severiano Rodrigues da Cunha, 410, Conjunto Guanabara, Uberaba/MG · CEP 38080-450<br>viphops1@gmail.com · (11) 95679-0816 · Atendimento VIP: seg a sex, 9h às 17h</footer>
 </body>
 </html>

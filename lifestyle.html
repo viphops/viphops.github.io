@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Lifestyle VIP HOPS — Água Lupulada Premium para quem tem vida ativa e valoriza bem-estar. 0% álcool, 0% açúcar, 0% calorias, lúpulos nobres importados diretamente da Alemanha.">
+<meta name="theme-color" content="#10281a">
+<title>Lifestyle | VIP HOPS Água Lupulada Premium</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f8f3;--paper:#fcfdfa;--ink:#123f22;--ink2:#265c35;--muted:#3a6544;--green:#0f8a33;--deep:#10281a;--gold:#7d5a10;--gold2:#dcbc63;--line:#d9e0d2;--line-gold:#d8c58d;--serif:"Marcellus",serif;--italic:"Cormorant Garamond",serif;--sans:"Jost",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.7}
+.wrap{max-width:980px;margin:0 auto;padding:0 28px}
+header{position:sticky;top:0;background:rgba(252,253,250,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);z-index:10}
+.header-in{display:flex;justify-content:space-between;align-items:center;min-height:72px;gap:16px}
+.brand{line-height:1;text-decoration:none}.brand .vip{display:block;font-family:var(--serif);font-size:24px;letter-spacing:.14em;color:var(--gold)}
+.brand .hops{display:block;font-family:var(--serif);font-size:15px;letter-spacing:.42em;color:var(--green)}
+.brand small{display:block;margin-top:4px;font-size:8.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:12px 26px;border-radius:999px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;text-decoration:none}
+.btn-gold{background:linear-gradient(135deg,#9a741f,#6e4f0c);color:#fffdf4}
+.btn-outline{border:1px solid var(--line-gold);color:var(--green)}
+.hero{text-align:center;padding:76px 0 54px;background:radial-gradient(800px 460px at 50% 0%,#e3eedd,transparent 65%),var(--bg)}
+.eyebrow{font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(42px,6vw,70px);line-height:1.1;color:var(--deep);margin:20px 0}
+h1 em,h2 em{font-family:var(--italic);font-style:italic;color:var(--gold)}
+.hero p{max-width:640px;margin:0 auto;color:var(--ink2);font-size:18px}
+.hero img{width:min(460px,100%);margin:44px auto 0;border-radius:18px;border:1px solid var(--line-gold);box-shadow:0 30px 60px rgba(16,40,26,.14)}
+section{padding:72px 0}.paper{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.4vw,48px);line-height:1.16;color:var(--deep);margin:12px 0 24px}
+.copy p{color:var(--ink2);font-size:17.5px;margin-bottom:18px;max-width:760px}
+.copy strong{color:var(--green);font-weight:500}
+.quote{font-family:var(--italic);font-style:italic;font-size:clamp(26px,3.6vw,36px);line-height:1.4;color:var(--deep);text-align:center;max-width:780px;margin:10px auto}
+.quote span{color:var(--gold)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.step{background:var(--paper);padding:34px 28px}.step .n{font-family:var(--italic);font-style:italic;color:var(--gold);font-size:20px}
+.step h3{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--deep);margin:8px 0}.step p{color:var(--ink2);font-size:15.5px}
+.seals{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-top:44px}
+.seal{text-align:center;padding:26px 8px;border-left:1px solid var(--line)}.seal:first-child{border-left:none}
+.seal b{display:block;font-family:var(--italic);font-size:34px;color:var(--green)}.seal span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink2)}
+.note{font-size:13.5px;color:var(--muted);margin-top:22px}
+.cta{text-align:center}.cta .actions{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+footer{background:var(--deep);color:#c4d3ba;text-align:center;padding:48px 28px;font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:40px}
+.card{background:var(--paper);padding:34px 28px}.card h3{font-family:var(--serif);font-weight:400;font-size:21px;color:var(--deep);margin-bottom:10px}.card p{color:var(--ink2);font-size:15.5px}
+.cards4{grid-template-columns:repeat(4,1fr)}
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center}
+.split img,.wide-img{width:100%;border-radius:18px;border:1px solid var(--line-gold);box-shadow:0 24px 50px rgba(16,40,26,.12);object-fit:cover}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.gallery figure{margin:0}.gallery img{width:100%;height:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;border:1px solid var(--line-gold)}
+.gallery figcaption{font-size:13px;color:var(--muted);text-align:center;margin-top:8px;letter-spacing:.08em;text-transform:uppercase}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}.trio img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:14px;border:1px solid var(--line-gold)}
+@media(max-width:760px){.steps,.cards,.cards4{grid-template-columns:1fr}.seals{grid-template-columns:repeat(2,1fr)}.split{grid-template-columns:1fr;gap:28px}.gallery{grid-template-columns:repeat(2,1fr)}.trio{grid-template-columns:1fr}section{padding:54px 0}.wrap{padding:0 20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap header-in">
+<a class="brand" href="index.html"><span class="vip">VIP</span><span class="hops">HOPS</span><small>Água Lupulada Premium</small></a>
+<a class="btn btn-gold" href="index.html#comprar">Comprar agora</a>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+<p class="eyebrow">Infusão de lúpulo alemão</p>
+<h1>Para quem é<br><em>a VIP HOPS?</em></h1>
+<p><strong>Para quem não quer apenas matar a sede — quer viver uma nova experiência.</strong></p>
+<p style="margin-top:16px">A VIP HOPS foi criada para pessoas que procuram uma alternativa diferenciada às bebidas tradicionais e querem transformar momentos simples de hidratação em uma experiência mais refrescante, sofisticada e cheia de personalidade.</p>
+<p style="margin-top:16px">Com 0% de álcool, 0% de açúcar e 0% de calorias, a VIP HOPS combina água gaseificada com a essência do lúpulo, tornando-se uma opção para diferentes momentos do dia — seja depois do treino, em um encontro com amigos, na praia ou simplesmente quando você quer algo diferente para beber.</p>
+<img src="assets/lifestyle-abertura.jpg" alt="VIP HOPS para quem vive em movimento">
+</div></div>
+
+<section><div class="wrap copy">
+<div class="cards cards4" style="margin-top:0">
+<div class="card"><h3>Para quem tem uma vida ativa</h3><p>Atletas e pessoas que praticam atividades físicas e buscam opções refrescantes para acompanhar sua rotina.</p></div>
+<div class="card"><h3>Para quem vive em movimento</h3><p>Academias, treinos e momentos de recuperação ganham uma alternativa diferente, leve e sem álcool.</p></div>
+<div class="card"><h3>Para quem ama esporte e aventura</h3><p>Uma bebida para acompanhar pedaladas, trilhas, praia, passeios e todos aqueles momentos que pedem frescor.</p></div>
+<div class="card"><h3>Para quem valoriza bem-estar</h3><p>Para quem presta atenção nas escolhas do dia a dia e procura uma experiência sem álcool, açúcar ou calorias.</p></div>
+</div>
+</div></section>
+
+<section class="paper"><div class="wrap copy">
+<p class="eyebrow">Seu ritual, seu estilo</p>
+<h2>VIP HOPS em <em>cada conquista</em></h2>
+<div class="split">
+<div>
+<p class="eyebrow">Foco e performance</p>
+<h2 style="font-size:32px">Após o treino, <em>antes da vitória</em></h2>
+<p>Recupere-se com o frescor absoluto de VIP HOPS. A hidratação sem culpa que acompanha sua disciplina e prepara você para o próximo desafio.</p>
+</div>
+<img src="assets/lifestyle-foco.jpg" alt="VIP HOPS, hidratação de um jeito diferente">
+</div>
+<div class="split" style="margin-top:56px">
+<img src="assets/hero-antigo.jpg" alt="Lata VIP HOPS gelada na mão">
+<div>
+<p class="eyebrow">Sabores e conexões</p>
+<h2 style="font-size:32px">Na mesa, <em>sem concessões</em></h2>
+<p>Eleve seus jantares e encontros sociais com a sofisticação do lúpulo alemão. VIP HOPS é a escolha premium para brindar com clareza e sabor incomparável.</p>
+<p class="eyebrow" style="margin-top:34px">Vitalidade e lazer</p>
+<h2 style="font-size:32px">O frescor <em>que te move</em></h2>
+<p>Do beach club à trilha, VIP HOPS é a companhia perfeita para o lazer ativo. Desfrute da leveza e do sabor artesanal em cada aventura, mantendo-se sempre hidratado.</p>
+</div>
+</div>
+</div></section>
+
+<section><div class="wrap copy">
+<p class="eyebrow">Quem já experimentou</p>
+<h2>A voz de quem <em>escolhe diferente</em></h2>
+<div class="cards">
+<div class="card"><p>“Bebida super refrescante, adorei, zero álcool, é o que eu estava procurando.”</p><h3 style="margin-top:14px">Claudiane</h3></div>
+<div class="card"><p>“Meu Deus, é uma pancada, que bebida top!”</p><h3 style="margin-top:14px">Rafael</h3></div>
+<div class="card"><p>“Uma bebida super refrescante, sabor completamente diferente dos outros, é a minha bebida após o meu esporte favorito, depois do futebol, sempre vou hidratar agora com a VIP HOPS.”</p><h3 style="margin-top:14px">Edney</h3></div>
+</div>
+</div></section>
+
+<section class="cta"><div class="wrap">
+<p class="eyebrow">Pronto para elevar seu ritual?</p>
+<h2>Sua hidratação <em>com mais saúde</em></h2>
+<p style="color:var(--ink2);font-size:17px;max-width:620px;margin:0 auto">Descubra o frescor absoluto e a hidratação elevada que só a VIP HOPS pode oferecer. Compre direto ou revenda para todo o Brasil.</p>
+<div class="actions">
+<a class="btn btn-gold" href="index.html#comprar">Comprar agora</a>
+<a class="btn btn-outline" href="historia.html">Conheça nossa história</a>
+</div>
+</div></section>
+</main>
+
+<footer>VIP HOPS — Água Lupulada Premium · Infusão de lúpulo alemão 0,0%<br>Fernando Antônio Rezende Jr. · CNPJ 59.068.719/0001-07<br>Armazém VIP · Rua Dr. João Severiano Rodrigues da Cunha, 410, Conjunto Guanabara, Uberaba/MG · CEP 38080-450<br>viphops1@gmail.com · (11) 95679-0816 · Atendimento VIP: seg a sex, 9h às 17h</footer>
+</body>
+</html>
